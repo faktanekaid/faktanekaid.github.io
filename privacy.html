@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Faktaneka Uploader</title>
+  <style>
+    :root { --bg: #0f1428; --card: #181f3b; --gold: #f5b942; --text: #f7f4ec; --muted: #c2c9de; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 32px 18px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid rgba(245, 185, 66, 0.25);
+      border-radius: 16px;
+      padding: 36px 32px;
+    }
+    h1 { color: var(--gold); font-size: 1.9rem; margin-bottom: 6px; }
+    .updated { color: #8f99b8; font-size: 14px; margin-bottom: 24px; }
+    h2 { color: #ffe09a; font-size: 1.15rem; margin-top: 24px; margin-bottom: 8px; }
+    p, li { color: var(--muted); font-size: 15px; margin-bottom: 10px; }
+    ul { padding-left: 20px; }
+    a { color: var(--gold); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <div class="updated">Last updated: December 30, 2026</div>
+
+    <p>This Privacy Policy explains how <strong>Faktaneka Uploader</strong> ("the Application"), operated by <strong>Faktaneka</strong> (<a href="mailto:faktanekaid@gmail.com">faktanekaid@gmail.com</a>), handles data when connecting to YouTube API Services.</p>
+
+    <h2>1. Purpose and Scope</h2>
+    <p>Faktaneka Uploader is a private, single-owner automation tool used solely to upload, schedule, and manage educational videos created for the owner's official YouTube channel (<strong>@Faktaneka</strong>). It is not offered to the public for third-party account access.</p>
+
+    <h2>2. Data Accessed via Google APIs</h2>
+    <p>The Application requests the following OAuth 2.0 scope strictly as needed for publishing videos:</p>
+    <ul>
+      <li><code>https://www.googleapis.com/auth/youtube.upload</code> — to upload rendered video files and associated metadata (title, description, tags, category, and visibility status) to the authorized YouTube channel.</li>
+    </ul>
+    <p>The Application does <strong>not</strong> collect, store, or process personal data from viewers or third-party users.</p>
+
+    <h2>3. Data Storage and Sharing</h2>
+    <ul>
+      <li>OAuth refresh tokens are stored exclusively in encrypted GitHub Actions Secrets or on the channel owner's private local device.</li>
+      <li>No Google user data is sold, rented, transferred, or shared with any third party.</li>
+      <li>No Google user data is used for advertising or machine learning training.</li>
+    </ul>
+
+    <h2>4. Google API Services User Data Policy &amp; Revocation</h2>
+    <p>The Application's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <p>Access to Google APIs can be revoked at any time via <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account Permissions</a>. The Application also complies with the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms of Service</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+
+    <h2>5. Contact</h2>
+    <p>For questions about this Privacy Policy or data deletion requests, contact <a href="mailto:faktanekaid@gmail.com">faktanekaid@gmail.com</a>.</p>
+    <p style="margin-top:24px;"><a href="./index.html">&larr; Back to Home</a></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faktaneka — History in 3D</title>
+  <style>
+    :root { --bg: #0f1428; --card: #181f3b; --gold: #f5b942; --text: #f7f4ec; --muted: #b6bdd4; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #2d1e36 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 680px;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid rgba(245, 185, 66, 0.28);
+      border-radius: 20px;
+      padding: 40px 32px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      border: 1px solid rgba(245, 185, 66, 0.4);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1 { font-size: 2.2rem; letter-spacing: 0.04em; color: var(--gold); margin-bottom: 10px; }
+    p { color: var(--muted); line-height: 1.65; margin-bottom: 18px; }
+    .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 24px; }
+    a.btn {
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    a.primary { background: var(--gold); color: #161006; }
+    a.secondary { border: 1px solid rgba(245, 185, 66, 0.4); color: var(--text); }
+    footer { margin-top: 28px; font-size: 13px; color: #8c95b3; }
+    footer a { color: var(--gold); text-decoration: none; margin: 0 8px; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="badge">YouTube Channel &amp; Internal Tool</div>
+    <h1>FAKTANEKA</h1>
+    <p>Unbelievable true stories from history — visualized in 3D. Faktaneka produces short-form and long-form educational history videos rendered with Three.js.</p>
+    <p><strong>Faktaneka Uploader</strong> is a private internal publishing tool used solely by the channel owner to upload and manage videos on the official <strong>@Faktaneka</strong> YouTube channel via YouTube Data API v3.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://www.youtube.com/@Faktaneka" target="_blank" rel="noopener">Visit @Faktaneka on YouTube</a>
+      <a class="btn secondary" href="./privacy.html">Privacy Policy</a>
+    </div>
+    <footer>
+      <a href="./privacy.html">Privacy Policy</a> ·
+      <a href="./terms.html">Terms of Service</a> ·
+      <a href="mailto:faktanekaid@gmail.com">Contact</a>
+    </footer>
+  </main>
+</body>
+</html>
